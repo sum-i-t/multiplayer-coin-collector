@@ -26,14 +26,8 @@ g++ main.cpp -o client -std=c++17 -pthread
 ### Start Server
 ./server
 
-shell
-Copy code
-
 ### Start Two Clients (in separate terminals)
 ./client
-
-pgsql
-Copy code
 
 ## Controls
 
@@ -54,4 +48,4 @@ queued delayed processing.
 The client interpolates player positions between server updates to prevent stutter.
 
 ## Demo Video
-(Add your unlisted video link here)
+https://www.youtube.com/watch?v=dJwHgwE4PPk
